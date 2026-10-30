@@ -696,5 +696,19 @@ dialog::backdrop{background:rgba(11,31,58,.6);backdrop-filter:blur(3px)}
   document.getElementById('ano').textContent = new Date().getFullYear();
 })();
 </script>
+<!-- Google Ads: conversao Contato no clique do WhatsApp -->
+<script>
+  document.addEventListener('click', function(e){
+    var link = e.target.closest('a[href*="wa.me"]');
+    if (link && typeof gtag === 'function') {
+      gtag('event','conversion',{
+        'send_to':'AW-18242053108/BQs7CKb-ia8dEPTHvvpD',
+        'value':1.0,
+        'currency':'BRL',
+        'transport_type':'beacon'
+      });
+    }
+  });
+</script>
 </body>
 </html>
